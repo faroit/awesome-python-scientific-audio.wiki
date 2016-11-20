@@ -1,5 +1,14 @@
 # Python in Audio Research
 
+## Start Python Audio in 3 Minutes
+
+```sh
+pip install soundfile
+pip install numpy
+```
+
+
+
 ## Tutorials/Books
 
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) Excellent Book, look for the Tutorial notebooks
@@ -16,6 +25,10 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
 * [Sound Field Synthesis Toolbox](Sound Field Synthesis Toolbox for Python)
 * [BrianHears, Auditory Models](http://www.briansimulator.org/docs/index.html)
+* FFT (use scipy.fftpack.fft instead of np.fft)
+* pyFFTW3
+* [pyAV](https://mikeboers.github.io/PyAV)
+* [Audioread](https://github.com/beetbox/audioread) general purpose audio decoder
 * [NSGT](https://github.com/grrrr/nsgt)
 * [MDCT](https://github.com/nils-werner/mdct)
 * [STFT](https://github.com/nils-werner/stft)
@@ -35,7 +48,9 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * Scikit-LEarn
 * Keras
 * mir_eval
-
+* [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) Feature Extraction + Classification
+* [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
+* [PYO](https://github.com/belangeo/pyo) C++ lib with python bindings for realtime audio (like supercollider)
 * dsdtools
 * commonfate
 * beta_ntf
@@ -48,7 +63,12 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 ### Statistics
 
+* Statsmodels
+* Scipy.stats
+* 
+
 ### Speed
 
 * Numba
 * CFFI
+* PyCUDA (FFT)
