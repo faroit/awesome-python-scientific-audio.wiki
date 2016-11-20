@@ -21,4 +21,21 @@
 * [NUSSL](https://github.com/interactiveaudiolab/nussl)
 * Scikit-LEarn
 * Keras
-* 
+* mir_eval
+
+* dsdtools
+* commonfate
+* beta_ntf
+
+### Visualisation/Plotting
+
+* matplotlib
+* seaborn
+* bokeh
+
+### Statistics
+
+### Speed
+
+* Numba
+* CFFI
