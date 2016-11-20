@@ -73,6 +73,11 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * Scipy.stats
 * 
 
+### Symbolic Music
+
+* Music21
+* MIDO
+
 ### Speed
 
 * Numba
