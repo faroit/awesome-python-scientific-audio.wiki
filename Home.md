@@ -14,10 +14,8 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 ### Courses/Notebooks
 
 * https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
-
 * [Sound Field Synthesis Toolbox](Sound Field Synthesis Toolbox for Python)
 * [BrianHears, Auditory Models](http://www.briansimulator.org/docs/index.html)
-
 * [NSGT](https://github.com/grrrr/nsgt)
 * [MDCT](https://github.com/nils-werner/mdct)
 * [STFT](https://github.com/nils-werner/stft)
