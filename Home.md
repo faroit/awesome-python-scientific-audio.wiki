@@ -11,13 +11,21 @@
 
 Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it doesn't
 
-### 
+### Courses/Notebooks
+
+* https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
+
+* [Sound Field Synthesis Toolbox](Sound Field Synthesis Toolbox for Python)
+* [BrianHears, Auditory Models](http://www.briansimulator.org/docs/index.html)
 
 * [NSGT](https://github.com/grrrr/nsgt)
 * [MDCT](https://github.com/nils-werner/mdct)
 * [STFT](https://github.com/nils-werner/stft)
+* [Gammatone](https://github.com/detly/gammatone)
+* [Loudness](https://github.com/deeuu/loudness)
 * (Py)Soundfile
 * (Py)Soundcard
+* [python-sounddevice = another portaudio wrapper](https://github.com/spatialaudio/python-sounddevice)
 * PyRubberband
 * Resampy
 * [https://github.com/stitchfix/NTFLib](https://github.com/stitchfix/NTFLib)
