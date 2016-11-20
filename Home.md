@@ -1,4 +1,4 @@
-# Python for Audio Heads
+# Python in Audio Research
 
 ## Tutorials/Books
 
@@ -7,8 +7,15 @@
 
 ## Basic Audio Packages
 
+## Read/Write
+
+Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it doesn't
+
 ### 
 
+* [NSGT](https://github.com/grrrr/nsgt)
+* [MDCT](https://github.com/nils-werner/mdct)
+* [STFT](https://github.com/nils-werner/stft)
 * (Py)Soundfile
 * (Py)Soundcard
 * PyRubberband
