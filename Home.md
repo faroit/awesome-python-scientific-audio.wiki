@@ -9,7 +9,18 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 ```sh
 pip install soundfile
-pip install numpy
+```
+
+```python
+def process_audio(signal, factor=1.0):
+    return signal * multiplier
+
+# read wavfile into numpy array of shape (nb_channels, nb_samples)
+audio, fs = sf.read("input.wav")
+# Process audio
+processed_audio = process_audio(audio, factor=0.5)
+# write out processed audio to file
+sf.write("out.wav", processed_audio, fs)
 ```
 
 ## Graphical Dev Environments
