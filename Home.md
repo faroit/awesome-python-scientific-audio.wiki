@@ -8,6 +8,12 @@ pip install numpy
 ```
 
 
+## Graphical Dev Environments
+
+* [Atom](https://atom.io) + Plugins
+* [Spyder]
+* [pyCharm]
+* [Eclipse]
 
 ## Tutorials/Books
 
