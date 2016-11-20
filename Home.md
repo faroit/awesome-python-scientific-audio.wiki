@@ -1,5 +1,7 @@
 # Python in Audio Research
 
+[The Ecosystem](http://anvaka.github.io/pm/#/galaxy/python?cx=-2700&cy=377&cz=5622&lx=-0.0869&ly=-0.2315&lz=-0.0338&lw=0.9684&ml=150&s=1.75&l=1&v=2015-09-27T13-00-00Z)
+
 ## Start Python Audio in 3 Minutes
 
 ```sh
@@ -10,7 +12,7 @@ pip install numpy
 
 ## Graphical Dev Environments
 
-* [Atom](https://atom.io) + Plugins
+* [Atom](https://atom.io) + [Flake8](https://atom.io/packages/linter-flake8)
 * [Spyder]
 * [pyCharm]
 * [Eclipse]
@@ -82,5 +84,10 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 ### Speed
 
 * Numba
-* CFFI
+
+### Bind Existing Libs
+
+* [Matlab_Wrapper](https://github.com/mrkrd/matlab_wrapper) runs code in matlab and returns results to python
+* [CFFI]()
+* [pybind11](https://pypi.python.org/pypi/pybind11)
 * PyCUDA (FFT)
