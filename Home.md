@@ -26,6 +26,8 @@ pip install numpy
 
 ## Read/Write
 
+* [pySox](https://github.com/rabitt/pysox)
+
 Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it doesn't
 
 ### Courses/Notebooks
