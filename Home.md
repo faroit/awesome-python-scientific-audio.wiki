@@ -77,6 +77,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 * Music21
 * MIDO
+* [Mingus](http://bspaans.github.io/python-mingus/)
 
 ### Speed
 
