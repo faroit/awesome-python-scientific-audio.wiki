@@ -53,8 +53,15 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * [essentia](http://essentia.upf.edu)
 * [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host)
 * [NUSSL](https://github.com/interactiveaudiolab/nussl)
+
+### Machine-Learning / Deep Neural Networks
+
 * Scikit-LEarn
 * Keras
+* Lasagne
+* Tensorflow
+* 
+
 * mir_eval
 * [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) Feature Extraction + Classification
 * [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
@@ -62,6 +69,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * dsdtools
 * commonfate
 * beta_ntf
+* [Simfa, NMF flavors](http://nimfa.biolab.si)
 
 ### Visualisation/Plotting
 
