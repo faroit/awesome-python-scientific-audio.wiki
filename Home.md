@@ -13,7 +13,7 @@ pip install numpy
 ## Graphical Dev Environments
 
 * [Atom](https://atom.io) + [Flake8](https://atom.io/packages/linter-flake8)
-* [Spyder]
+* [Spyder](https://github.com/spyder-ide/spyder)
 * [pyCharm]
 * [Eclipse]
 
