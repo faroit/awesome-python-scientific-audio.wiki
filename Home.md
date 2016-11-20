@@ -1,7 +1,7 @@
 # Python in Audio Research
 
 this is made to be comprehensive, curated list of audio libraries. 
-There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it not up to date and includes too much packages of special interest.
+There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it not up to date and includes too much packages of special interest mostly not relevant for scientific applications. [Awesome-Python](https://github.com/vinta/awesome-python) is a curated list of python packages. However the audio section is a bit small.
 
 [The Ecosystem](http://anvaka.github.io/pm/#/galaxy/python?cx=-2700&cy=377&cz=5622&lx=-0.0869&ly=-0.2315&lz=-0.0338&lw=0.9684&ml=150&s=1.75&l=1&v=2015-09-27T13-00-00Z)
 
