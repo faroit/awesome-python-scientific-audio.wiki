@@ -1,5 +1,8 @@
 # Python in Audio Research
 
+this is made to be comprehensive, curated list of audio libraries. 
+There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it not up to date and includes too much packages of special interest.
+
 [The Ecosystem](http://anvaka.github.io/pm/#/galaxy/python?cx=-2700&cy=377&cz=5622&lx=-0.0869&ly=-0.2315&lz=-0.0338&lw=0.9684&ml=150&s=1.75&l=1&v=2015-09-27T13-00-00Z)
 
 ## Start Python Audio in 3 Minutes
@@ -51,7 +54,9 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * [https://github.com/stitchfix/NTFLib](https://github.com/stitchfix/NTFLib)
 * [librosa](https://github.com/librosa/librosa)
 * [Madmom](https://github.com/CPJKU/madmom)
-* [essentia](http://essentia.upf.edu)
+* [essentia](http://essentia.upf.edu) C++ feature extractor + general purpose audio/MIR related dsp algorithms like pitch tracking, beat detection
+* [aubio](http://aubio.org/) feature extractor, written in C, python interface
+* [audiolazy](https://github.com/danilobellini/audiolazy) Realtime Audio Processing lib, general purpose
 * [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host)
 
 ### Machine-Learning / Deep Neural Networks
@@ -96,7 +101,8 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 ### Symbolic Music
 
 * Music21
-* MIDO
+* MIDO Realtime MIDI
+* [Pretty-MIDI](https://github.com/craffel/pretty-midi) Utility functions for handling MIDI data in a nice/intuitive way
 * [Mingus](http://bspaans.github.io/python-mingus/)
 
 ### Speed
