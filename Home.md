@@ -62,7 +62,12 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * Keras
 * Lasagne
 * Tensorflow
-* 
+
+#### Optimization
+
+* [Scipy Optimize](https://docs.scipy.org/doc/scipy-0.18.1/reference/optimize.html)
+* [BayesPy - Bayesian Python](https://github.com/bayespy/bayespy)
+* [lmfit-py](http://lmfit.github.io/lmfit-py/) Non-Linear Least-Square Minimization and Curve-Fitting for Python
 
 * mir_eval
 * [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) Feature Extraction + Classification
