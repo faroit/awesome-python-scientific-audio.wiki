@@ -9,7 +9,6 @@ pip install soundfile
 pip install numpy
 ```
 
-
 ## Graphical Dev Environments
 
 * [Atom](https://atom.io) + [Flake8](https://atom.io/packages/linter-flake8)
