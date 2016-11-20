@@ -30,6 +30,24 @@ sf.write("out.wav", processed_audio, fs)
 * [pyCharm]
 * [Eclipse]
 
+## from awesome list
+
+* [audiolazy](https://github.com/danilobellini/audiolazy) - Expressive Digital Signal Processing (DSP) package for Python.
+* [audioread](https://github.com/beetbox/audioread) - Cross-library (GStreamer + Core Audio + MAD + FFmpeg) audio decoding.
+* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
+* [dejavu](https://github.com/worldveil/dejavu) - Audio fingerprinting and recognition.
+* [django-elastic-transcoder](https://github.com/StreetVoice/django-elastic-transcoder) - Django + [Amazon Elastic Transcoder](http://aws.amazon.com/elastictranscoder/).
+* [eyeD3](http://eyed3.nicfit.net/) - A tool for working with audio files, specifically MP3 files containing ID3 metadata.
+* [id3reader](http://nedbatchelder.com/code/modules/id3reader.py) - A Python module for reading MP3 meta data.
+* [m3u8](https://github.com/globocom/m3u8) - A module for parsing m3u8 file.
+* [mingus](http://bspaans.github.io/python-mingus/) - An advanced music theory and notation package with MIDI file and playback support.
+* [mutagen](https://bitbucket.org/lazka/mutagen) - A Python module to handle audio metadata.
+* [pydub](https://github.com/jiaaro/pydub) - Manipulate audio with a simple and easy high level interface.
+* [pyechonest](https://github.com/echonest/pyechonest) - Python client for the [Echo Nest](http://developer.echonest.com/) API.
+* [talkbox](http://scikits.appspot.com/talkbox) - A Python library for speech/signal processing.
+* [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
+* [tinytag](https://github.com/devsnd/tinytag) - A library for reading music meta data of MP3, OGG, FLAC and Wave files.
+
 ## Tutorials/Books
 
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) Excellent Book, look for the Tutorial notebooks
