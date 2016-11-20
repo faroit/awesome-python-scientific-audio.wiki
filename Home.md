@@ -9,7 +9,8 @@
 
 ### 
 
-* Soundfile
+* (Py)Soundfile
+* (Py)Soundcard
 * PyRubberband
 * Resampy
 * [https://github.com/stitchfix/NTFLib](https://github.com/stitchfix/NTFLib)
