@@ -54,7 +54,6 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * [Madmom](https://github.com/CPJKU/madmom)
 * [essentia](http://essentia.upf.edu)
 * [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host)
-* [NUSSL](https://github.com/interactiveaudiolab/nussl)
 
 ### Machine-Learning / Deep Neural Networks
 
@@ -73,9 +72,14 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) Feature Extraction + Classification
 * [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
 * [PYO](https://github.com/belangeo/pyo) C++ lib with python bindings for realtime audio (like supercollider)
-* dsdtools
-* commonfate
+
+#### Source Separation
+
+* [pyFASST](https://github.com/wslihgt/pyfasst)
+* [dsdtools](https://github.com/faroit/dsdtools)
+* [commonfate](https://github.com/aliutkus/commonfate)
 * beta_ntf
+* [NUSSL](https://github.com/interactiveaudiolab/nussl)
 * [Simfa, NMF flavors](http://nimfa.biolab.si)
 
 ### Visualisation/Plotting
@@ -86,9 +90,9 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 ### Statistics
 
+* Pandas
 * Statsmodels
 * Scipy.stats
-* 
 
 ### Symbolic Music
 
@@ -102,6 +106,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 ### Bind Existing Libs
 
+* [rpy2](http://rpy2.bitbucket.org/) call R from python
 * [Matlab_Wrapper](https://github.com/mrkrd/matlab_wrapper) runs code in matlab and returns results to python
 * [CFFI]()
 * [pybind11](https://pypi.python.org/pypi/pybind11)
