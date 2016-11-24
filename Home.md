@@ -19,10 +19,17 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 ### Spyder a.k.a the thing that looks like Matlab
 
-[Spyder](https://github.com/spyder-ide/spyder) is an Open Source Python IDE that comes with feautures like variable explorer and a builtin ipython kernel view. Sometimes a bit buggy, but if you really rely on the MATLAB workflow this is the way to go. ⚠️ painful to install without anaconda.
+[Spyder](https://github.com/spyder-ide/spyder) is an Open Source Python IDE that comes with feautures like variable explorer and a builtin iPython/jupyter kernel view. Sometimes a bit buggy, but if you really rely on the MATLAB workflow this is the way to go. ⚠️ painful to install without anaconda.
 
 ### Jupyter Notebooks
 
+Best way to generate reports that include code and and results/figures
+
+- 👍 Easy to share. Can be hosted on github.com or [jupyter nbviewer](http://nbviewer.jupyter.org/)
+- 👍 Looks great and you can [play audio](http://stackoverflow.com/a/30741861) right from the noteboook.
+- ✊ Working is cells works for short code segments, but can become messy, when there are many functions
+- 👎 Very limited builtin text editor
+- 👎 Native format is binary, so it not working nicely together with git
 
 
 ### Atom
@@ -73,6 +80,7 @@ sf.write("out.wav", processed_audio, fs)
 ## Tutorials/Books
 
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) Excellent Book, look for the Tutorial notebooks
+* [MIR Notebooks](http://musicinformationretrieval.com/)
 * [http://www.scipy-lectures.org/index.html](Deep Introduction to Numpy and Scipy)
 
 ### Basic Audio Packages
@@ -91,6 +99,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 #### Courses/Notebooks
 
 * https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
+* https://github.com/unpingco/Python-for-Signal-Processing
 
 #### Transformations, General DSP
 
