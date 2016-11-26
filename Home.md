@@ -36,9 +36,9 @@ Best way to generate reports that include code and and results/figures
 
 [Atom](https://atom.io) is a relatively new open source text editor which has a great plugin system.
 
+* [Python-Autocomplete](https://atom.io/packages/autocomplete-python) autocompletion powered by Jedi. Also Go-to-definition.
 * [Flake8](https://atom.io/packages/linter-flake8)
-* [Hydrogen](https://atom.io/packages/hydrogen)
-* 
+* ⭐️[Hydrogen](https://atom.io/packages/hydrogen) Jupyter notebook like environment inside Atom. Allows you to run cells similar to Matlab. 
 
 ## Graphical Dev Environments
 
