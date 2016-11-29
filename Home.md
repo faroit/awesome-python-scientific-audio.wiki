@@ -109,10 +109,10 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 * [NSGT](https://github.com/grrrr/nsgt)
 * [MDCT](https://github.com/nils-werner/mdct)
-* [STFT](https://github.com/nils-werner/stft)
+* [STFT](https://github.com/nils-werner/stft)²³
 * [Gammatone](https://github.com/detly/gammatone)
 * [Loudness](https://github.com/deeuu/loudness)
-* [Sidekit](http://lium.univ-lemans.fr/sidekit) Speaker and Language recognition
+* [Sidekit](http://lium.univ-lemans.fr/sidekit)³ Speaker and Language recognition
 * [talkbox](http://scikits.appspot.com/talkbox) - General speech/signal processing algorithms.
 * [Resampy](https://github.com/bmcfee/resampy) Efficient, high quality sample rate conversion.
 
