@@ -113,7 +113,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 * [Gammatone](https://github.com/detly/gammatone)
 * [Loudness](https://github.com/deeuu/loudness)
 * [Sidekit](http://lium.univ-lemans.fr/sidekit)³ Speaker and Language recognition
-* [talkbox](http://scikits.appspot.com/talkbox) - General speech/signal processing algorithms.
+* [talkbox](http://scikits.appspot.com/talkbox)² General speech/signal processing algorithms. ⚠️ Not maintained. 
 * [Resampy](https://github.com/bmcfee/resampy) Efficient, high quality sample rate conversion.
 
 #### Perceptial/Auditory Models
