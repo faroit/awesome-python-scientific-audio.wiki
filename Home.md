@@ -120,7 +120,7 @@ Do not use scipy.io.wavfile, because it doesn't scale the data to [0, 1] also it
 
 * [Sound Field Synthesis Toolbox](Sound Field Synthesis Toolbox for Python)
 * [BrianHears, Auditory Models](http://www.briansimulator.org/docs/index.html)
-
+* [Catchy](https://github.com/jvbalen/catchy)
 
 #### Special Interest
 
