@@ -82,6 +82,7 @@ sf.write("out.wav", processed_audio, fs)
 * [Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook) Excellent Book, look for the Tutorial notebooks
 * [MIR Notebooks](http://musicinformationretrieval.com/)
 * [http://www.scipy-lectures.org/index.html](Deep Introduction to Numpy and Scipy)
+* [From Python to Numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
 
 ### Basic Audio Packages
 
