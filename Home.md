@@ -8,6 +8,8 @@ The idea of this repository is to create a comprehensive, curated list of python
  
 There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it not up to date and includes too many packages of special interest that are mostly not relevant for scientific applications. [Awesome-Python](https://github.com/vinta/awesome-python) is large curated list of python packages. However the audio section is very small. 
 
+### Audio Related Packages
+
 #### Read/Write
 
 * [(Py)Soundfile](https://github.com/bastibe/PySoundFile) - is an audio library based on libsndfile, CFFI, and NumPy
@@ -67,37 +69,6 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [dejavu](https://github.com/worldveil/dejavu) - Audio fingerprinting and recognition.
 * [Catchy](https://github.com/jvbalen/catchy) - Corpus Analysis Tools for Computational Hook Discovery
 
-#### Feature extraction
-
-* [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
-* [aubio](http://aubio.org/) feature extractor, written in C, python interface
-* [audiolazy](https://github.com/danilobellini/audiolazy) Realtime Audio Processing lib, general purpose
-
-## Web + Audio
-
-* [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
-
-## Packages to access public APIs / Parse Datasets
-
-* [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
-* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
-* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
-* [dsdtools](https://github.com/faroit/dsdtools) - parse and process the demixing secrets dataset 
-* [medleydb](https://github.com/marl/medleydb) - parse medleydb audio + annotations
-
-### Machine-Learning / Deep Neural Networks
-
-* Scikit-Learn
-* Keras
-* Lasagne
-* Tensorflow
-
-#### Optimization
-
-* [Scipy Optimize](https://docs.scipy.org/doc/scipy-0.18.1/reference/optimize.html)
-* [BayesPy - Bayesian Python](https://github.com/bayespy/bayespy)
-* [lmfit-py](http://lmfit.github.io/lmfit-py/) Non-Linear Least-Square Minimization and Curve-Fitting for Python
-
 ### Symbolic Music / MIDI
 
 * [Music21](http://web.mit.edu/music21/) - a Toolkit for Computer-Aided Musicology
@@ -105,7 +76,25 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [Pretty-MIDI](https://github.com/craffel/pretty-midi) Utility functions for handling MIDI data in a nice/intuitive way
 * [mingus](http://bspaans.github.io/python-mingus/) - An advanced music theory and notation package with MIDI file and playback support.
 
-### Bindings/Wrappers to other languages
+#### Feature extraction
+
+* [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
+* [aubio](http://aubio.org/) feature extractor, written in C, python interface
+* [audiolazy](https://github.com/danilobellini/audiolazy) Realtime Audio Processing lib, general purpose
+
+#### Web + Audio
+
+* [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
+
+#### Packages to access public APIs / Parse Datasets
+
+* [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
+* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
+* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
+* [dsdtools](https://github.com/faroit/dsdtools) - parse and process the demixing secrets dataset 
+* [medleydb](https://github.com/marl/medleydb) - parse medleydb audio + annotations
+
+#### Bindings/Wrappers to other languages
 
 * [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host) - interface compiled vamp plugins
 * [PyAU](https://github.com/simlmx/pyau) - Python Audio Unit Host
