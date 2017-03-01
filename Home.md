@@ -8,28 +8,6 @@ The idea of this repository is to create a comprehensive, curated list of python
  
 There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it not up to date and includes too many packages of special interest that are mostly not relevant for scientific applications. [Awesome-Python](https://github.com/vinta/awesome-python) is large curated list of python packages. However the audio section is very small. 
 
-## Python Workflows
-
-### Spyder a.k.a the thing that looks like Matlab
-
-[Spyder](https://github.com/spyder-ide/spyder) is an Open Source Python IDE that comes with feautures like variable explorer and a builtin iPython/jupyter kernel view. Sometimes a bit buggy, but if you really rely on the MATLAB workflow this is the way to go. ⚠️ painful to install without anaconda.
-
-## IO
-
-* [pydub](https://github.com/jiaaro/pydub) - Manipulate audio with a simple and easy high level interface.
-* [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
-
-## Audio Metadata
-
-* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
-
-## Packages to access public APIs
-
-* [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
-* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
-
-### Basic Audio Packages
-
 #### Read/Write
 
 * [(Py)Soundfile](https://github.com/bastibe/PySoundFile) - is an audio library based on libsndfile, CFFI, and NumPy
@@ -50,15 +28,16 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [STFT](https://github.com/nils-werner/stft) - standalone STFT package
 * [Gammatone](https://github.com/detly/gammatone) - Gammatone filterbank implementation
 * [Sidekit](http://lium.univ-lemans.fr/sidekit) - Speaker and Language recognition
-* [talkbox](http://scikits.appspot.com/talkbox) - General speech/signal processing algorithms. ⚠️ Not maintained. 
 * [Resampy](https://github.com/bmcfee/resampy) - sample rate conversion.
 * [PyRubberband](https://github.com/bmcfee/pyrubberband) - A python wrapper for [rubberband](http://breakfastquay.com/rubberband/) to do pitch-shifting and time-stretching.
+* [pydub](https://github.com/jiaaro/pydub) - Manipulate audio with a simple and easy high level interface.
 
 #### Speech Processing
 
 * [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) - feature Extraction, Classification, Diarization
 * [SIDEKIT](http://lium.univ-lemans.fr/sidekit/) - Speaker and Language recognition.
 * [py-webrtcvad](https://github.com/wiseman/py-webrtcvad) -  interface to the WebRTC Voice Activity Detector
+* [talkbox](http://scikits.appspot.com/talkbox) - General speech/signal processing algorithms. ⚠️ Not maintained. 
 
 #### Perceptial/Auditory Models
 
@@ -69,6 +48,16 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 #### Realtime applications
 
 * [PYO](https://github.com/belangeo/pyo) - realtime audio engine similar supercollider
+
+#### Source Separation
+
+* [pyFASST](https://github.com/wslihgt/pyfasst)
+* [dsdtools](https://github.com/faroit/dsdtools)
+* [commonfate](https://github.com/aliutkus/commonfate)
+* [beta_ntf](https://code.google.com/archive/p/beta-ntf/)
+* [NUSSL](https://github.com/interactiveaudiolab/nussl)
+* [Simfa, NMF flavors](http://nimfa.biolab.si)
+* [NTFLib](https://github.com/stitchfix/NTFLib)
 
 #### Music Information Retrieval
 
@@ -85,6 +74,16 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [aubio](http://aubio.org/) feature extractor, written in C, python interface
 * [audiolazy](https://github.com/danilobellini/audiolazy) Realtime Audio Processing lib, general purpose
 
+## Web + Audio
+
+* [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
+
+## Packages to access public APIs
+
+* [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
+* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
+* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
+
 ### Machine-Learning / Deep Neural Networks
 
 * Scikit-Learn
@@ -97,16 +96,6 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [Scipy Optimize](https://docs.scipy.org/doc/scipy-0.18.1/reference/optimize.html)
 * [BayesPy - Bayesian Python](https://github.com/bayespy/bayespy)
 * [lmfit-py](http://lmfit.github.io/lmfit-py/) Non-Linear Least-Square Minimization and Curve-Fitting for Python
-
-#### Source Separation
-
-* [pyFASST](https://github.com/wslihgt/pyfasst)
-* [dsdtools](https://github.com/faroit/dsdtools)
-* [commonfate](https://github.com/aliutkus/commonfate)
-* [beta_ntf](https://code.google.com/archive/p/beta-ntf/)
-* [NUSSL](https://github.com/interactiveaudiolab/nussl)
-* [Simfa, NMF flavors](http://nimfa.biolab.si)
-* [NTFLib](https://github.com/stitchfix/NTFLib)
 
 ### Symbolic Music / MIDI
 
