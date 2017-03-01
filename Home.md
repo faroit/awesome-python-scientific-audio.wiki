@@ -51,13 +51,12 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 #### Source Separation
 
-* [pyFASST](https://github.com/wslihgt/pyfasst)
-* [dsdtools](https://github.com/faroit/dsdtools)
-* [commonfate](https://github.com/aliutkus/commonfate)
-* [beta_ntf](https://code.google.com/archive/p/beta-ntf/)
-* [NUSSL](https://github.com/interactiveaudiolab/nussl)
-* [Simfa, NMF flavors](http://nimfa.biolab.si)
-* [NTFLib](https://github.com/stitchfix/NTFLib)
+* [NUSSL](https://github.com/interactiveaudiolab/nussl) - common source separation algorithms + framework
+* [pyFASST](https://github.com/wslihgt/pyfasst) - Flexible Audio Source Separation Toolbox
+* [commonfate](https://github.com/aliutkus/commonfate) - Common Fate Transform
+* [beta_ntf](https://code.google.com/archive/p/beta-ntf/) - Non-Negative Tensor factorisation using PARAFAC
+* [Simfa, NMF flavors](http://nimfa.biolab.si) - Several NMF flavors
+* [NTFLib](https://github.com/stitchfix/NTFLib) - Sparse Beta-Divergence Tensor Factorization Library
 
 #### Music Information Retrieval
 
@@ -78,11 +77,13 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 * [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
 
-## Packages to access public APIs
+## Packages to access public APIs / Parse Datasets
 
 * [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
 * [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
 * [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
+* [dsdtools](https://github.com/faroit/dsdtools) - parse and process the demixing secrets dataset 
+* [medleydb](https://github.com/marl/medleydb) - parse medleydb audio + annotations
 
 ### Machine-Learning / Deep Neural Networks
 
