@@ -16,15 +16,17 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 ## IO
 
-* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
-* [dejavu](https://github.com/worldveil/dejavu) - Audio fingerprinting and recognition.
 * [pydub](https://github.com/jiaaro/pydub) - Manipulate audio with a simple and easy high level interface.
 * [TimeSide](https://github.com/Parisson/TimeSide) - Open web audio processing framework.
 
+## Audio Metadata
+
+* [beets](http://beets.io/) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
+
 ## Packages to access public APIs
 
-* [Youtube-Downloader](https://github.com/rg3/youtube-dl) Download youtube videos (and the audio)
-* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) A Python wrapper around the Soundcloud API
+* [Youtube-Downloader](https://github.com/rg3/youtube-dl) - Download youtube videos (and the audio)
+* [Soundcloud API](https://github.com/soundcloud/soundcloud-python) - A Python wrapper around the Soundcloud API
 
 ### Basic Audio Packages
 
@@ -32,55 +34,54 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 
 * [(Py)Soundfile](https://github.com/bastibe/PySoundFile) - is an audio library based on libsndfile, CFFI, and NumPy
 * [(Py)Soundcard](https://github.com/bastibe/PySoundCard) - is an audio library based on PortAudio for realtime audio processing
-* [pySox](https://github.com/rabitt/pysox)
-* [pyAV](https://mikeboers.github.io/PyAV)
-* [tinytag](https://github.com/devsnd/tinytag) - A library for reading music meta data of MP3, OGG, FLAC and Wave files.
+* [pySox](https://github.com/rabitt/pysox) - Python wrapper around sox
+* [pyAV](https://mikeboers.github.io/PyAV) - PyAV is a Pythonic binding for FFmpeg or Libav
+* [tinytag](https://github.com/devsnd/tinytag) - reading music meta data of MP3, OGG, FLAC and Wave files.
 * [audiolazy](https://github.com/danilobellini/audiolazy) - Expressive Digital Signal Processing (DSP) package for Python.
 * [audioread](https://github.com/beetbox/audioread) - Cross-library (GStreamer + Core Audio + MAD + FFmpeg) audio decoding.
 * [python-sounddevice](https://github.com/spatialaudio/python-sounddevice) another portaudio wrapper
 
-
-
 #### Transformations, General DSP
 
-* FFT (use scipy.fftpack.fft instead of np.fft)
-* pyFFTW3
-* [librosa](https://github.com/librosa/librosa)
+* FFT (part of scipy.fftpack (fast) and numpy (slower))
+* pyFFTW3 
+* [NSGT](https://github.com/grrrr/nsgt) - non-stationary gabor transform, constant-q
+* [MDCT](https://github.com/nils-werner/mdct) - MDCT transform
+* [STFT](https://github.com/nils-werner/stft) - standalone STFT package
+* [Gammatone](https://github.com/detly/gammatone) - Gammatone filterbank implementation
+* [Sidekit](http://lium.univ-lemans.fr/sidekit) - Speaker and Language recognition
+* [talkbox](http://scikits.appspot.com/talkbox) - General speech/signal processing algorithms. ⚠️ Not maintained. 
+* [Resampy](https://github.com/bmcfee/resampy) - sample rate conversion.
+* [PyRubberband](https://github.com/bmcfee/pyrubberband) - A python wrapper for [rubberband](http://breakfastquay.com/rubberband/) to do pitch-shifting and time-stretching.
 
-* [NSGT](https://github.com/grrrr/nsgt)
-* [MDCT](https://github.com/nils-werner/mdct)
-* [STFT](https://github.com/nils-werner/stft)²³
-* [Gammatone](https://github.com/detly/gammatone)
-* [Loudness](https://github.com/deeuu/loudness)
-* [Sidekit](http://lium.univ-lemans.fr/sidekit)³ Speaker and Language recognition
-* [talkbox](http://scikits.appspot.com/talkbox)² General speech/signal processing algorithms. ⚠️ Not maintained. 
-* [Resampy](https://github.com/bmcfee/resampy) Efficient, high quality sample rate conversion.
+#### Speech Processing
+
+* [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) - feature Extraction, Classification, Diarization
+* [SIDEKIT](http://lium.univ-lemans.fr/sidekit/) - Speaker and Language recognition.
+* [py-webrtcvad](https://github.com/wiseman/py-webrtcvad) -  interface to the WebRTC Voice Activity Detector
 
 #### Perceptial/Auditory Models
 
+* [Loudness](https://github.com/deeuu/loudness) - perceived loudness, includes Zwicker, Moore/Glasberg model
 * [Sound Field Synthesis Toolbox](Sound Field Synthesis Toolbox for Python)
-* [BrianHears, Auditory Models](http://www.briansimulator.org/docs/index.html)
-* [Catchy](https://github.com/jvbalen/catchy)
-
-#### Special Interest
-
-* [PyRubberband](https://github.com/bmcfee/pyrubberband) A python wrapper for [rubberband](http://breakfastquay.com/rubberband/) to do pitch-shifting and time-stretching.
+* [BrianHears](http://www.briansimulator.org/docs/index.html) - General Auditory Models
 
 #### Realtime applications
 
-* [PYO](https://github.com/belangeo/pyo) C++ lib with python bindings for realtime audio (like supercollider)
+* [PYO](https://github.com/belangeo/pyo) - realtime audio engine similar supercollider
 
 #### Music Information Retrieval
 
-* [essentia](http://essentia.upf.edu) C++ feature extractor + general purpose audio/MIR related DSP algorithms like pitch tracking, beat detection.
+* [librosa](https://github.com/librosa/librosa) - general audio and music analysis
+* [mir_eval](https://github.com/craffel/mir_eval) - common heuristic accuracy scores for various MIR tasks.
+* [essentia](http://essentia.upf.edu) - C++ based feature extractor + general purpose audio/MIR related DSP algorithms like pitch tracking, beat detection.
 * [Madmom](https://github.com/CPJKU/madmom) MIR packages with strong focus on beat detection, onset detection and chord recognition.
-* [mir_eval](https://github.com/craffel/mir_eval) common heuristic accuracy scores for various MIR tasks.
+* [dejavu](https://github.com/worldveil/dejavu) - Audio fingerprinting and recognition.
+* [Catchy](https://github.com/jvbalen/catchy) - Corpus Analysis Tools for Computational Hook Discovery
 
-#### 
-* [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) Feature Extraction + Classification
+#### Feature extraction
 
 * [pyYAAFE](http://yaafe.sourceforge.net) Python bindings for YAAFE
-
 * [aubio](http://aubio.org/) feature extractor, written in C, python interface
 * [audiolazy](https://github.com/danilobellini/audiolazy) Realtime Audio Processing lib, general purpose
 
@@ -102,24 +103,10 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [pyFASST](https://github.com/wslihgt/pyfasst)
 * [dsdtools](https://github.com/faroit/dsdtools)
 * [commonfate](https://github.com/aliutkus/commonfate)
-* beta_ntf
+* [beta_ntf](https://code.google.com/archive/p/beta-ntf/)
 * [NUSSL](https://github.com/interactiveaudiolab/nussl)
 * [Simfa, NMF flavors](http://nimfa.biolab.si)
 * [NTFLib](https://github.com/stitchfix/NTFLib)
-
-#### Speech Processing
-
-### Visualisation/Plotting
-
-* matplotlib
-* seaborn
-* bokeh
-
-### Statistics
-
-* Pandas
-* Statsmodels
-* Scipy.stats
 
 ### Symbolic Music / MIDI
 
@@ -128,18 +115,14 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [Pretty-MIDI](https://github.com/craffel/pretty-midi) Utility functions for handling MIDI data in a nice/intuitive way
 * [mingus](http://bspaans.github.io/python-mingus/) - An advanced music theory and notation package with MIDI file and playback support.
 
-### Speed up your code
-
-* Numba
-* PyCUDA (FFT)
-
 ### Bindings/Wrappers to other languages
 
+* [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host) - interface compiled vamp plugins
+* [PyAU](https://github.com/simlmx/pyau) - Python Audio Unit Host
 * [rpy2](http://rpy2.bitbucket.org/) call R from python
 * [Matlab_Wrapper](https://github.com/mrkrd/matlab_wrapper) runs code in matlab and returns results to python
 * [CFFI]() - easily interface c libraries
 * [pybind11](https://pypi.python.org/pypi/pybind11) - interface c++ code
-* [VamPy Host](https://code.soundsoftware.ac.uk/projects/vampy-host) - interface compiled vamp plugins
 
 ## Tutorials/Books
 
@@ -149,4 +132,3 @@ There is already [this list](https://wiki.python.org/moin/PythonInMusic), but it
 * [From Python to Numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
 * https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
 * https://github.com/unpingco/Python-for-Signal-Processing
-
